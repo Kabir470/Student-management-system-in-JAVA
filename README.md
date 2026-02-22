@@ -1,7 +1,14 @@
-1. AT first download and set-up the environment for JAVA and MySQL
-2. Change the database password to ur MySQL password in cnction.java file
-3. ALL the the reqired queries have already been  written in the Login.java
-4. Run the Login.java
-> 5. For creating admin profile- (pass is 87654321 and u'll find it in passForAdminProfileCreate.java)
-> 6. For creating student profile- (pass is 12345678 and u'll find it in passForStudentProfileCreate.java)
-7. It should work fine. (if not u can mail me at skkabir2704@gmail.com for any queries)
+# Student Management System (Java)
+
+A desktop Student Management System built with Java (Swing) and MySQL.  
+It supports admin and student workflows such as profile management, marks, fees, and leave handling.
+
+## Quick Setup
+1. Install Java and MySQL.
+2. Update DB credentials in `src/cnction.java`.
+3. Ensure required tables/queries are available (used by `src/Login.java`).
+4. Run `Login.java` to start the application.
+
+## Default Access Passwords
+- Admin profile creation password: `87654321` (`src/passForAdminProfileCreate.java`)
+- Student profile creation password: `12345678` (`src/passForStudentProfileCreate.java`)
